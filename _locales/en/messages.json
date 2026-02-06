@@ -1,0 +1,77 @@
+{
+  "extension_name": {
+    "message": "Papers2Assistant"
+  },
+  "extension_description": {
+    "message": "One-click jump from arXiv paper pages to paper reading assistant sites."
+  },
+  "button_management": {
+    "message": "Button Management"
+  },
+  "button_name": {
+    "message": "Button Name:"
+  },
+  "target_url_template": {
+    "message": "Target URL Template:"
+  },
+  "logo_url": {
+    "message": "Logo URL (optional):"
+  },
+  "button_color": {
+    "message": "Button Color:"
+  },
+  "button_preview": {
+    "message": "Button Preview:"
+  },
+  "add_button": {
+    "message": "Add Button"
+  },
+  "update_button": {
+    "message": "Update Button"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "configured_buttons": {
+    "message": "Configured Buttons:"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "no_configured_buttons": {
+    "message": "No configured buttons"
+  },
+  "preview_button": {
+    "message": "Preview Button"
+  },
+  "error_fill_required": {
+    "message": "Please fill in the button name and target URL template!"
+  },
+  "error_template_placeholder": {
+    "message": "Template must contain {id} placeholder!"
+  },
+  "error_invalid_logo": {
+    "message": "Invalid logo URL format!"
+  },
+  "error_invalid_color": {
+    "message": "Incorrect color format. Please use hexadecimal format (e.g. #ff0000) or RGB format (e.g. rgb(255, 0, 0))"
+  },
+  "confirm_delete": {
+    "message": "Are you sure you want to delete this button?"
+  },
+  "saved_successfully": {
+    "message": "Saved successfully!"
+  },
+  "deleted_successfully": {
+    "message": "Deleted successfully!"
+  },
+  "save_failed": {
+    "message": "Failed to save button. Please try again."
+  },
+  "delete_failed": {
+    "message": "Failed to delete button. Please try again."
+  }
+}

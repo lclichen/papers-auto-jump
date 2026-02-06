@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 450px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    h3 {
+      margin-top: 0;
+    }
+    .language-switcher {
+      float: right;
+      margin-top: -30px;
+    }
+    .language-switcher select {
+      padding: 5px;
+      border-radius: 4px;
+      border: 1px solid #ddd;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="color"] {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .color-picker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .color-picker input[type="color"] {
+      width: 50px;
+      height: 30px;
+      padding: 0;
+    }
+    button {
+      padding: 10px 15px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-right: 5px;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    button.delete {
+      background-color: #f44336;
+    }
+    button.delete:hover {
+      background-color: #d32f2f;
+    }
+    button.edit {
+      background-color: #2196F3;
+    }
+    button.edit:hover {
+      background-color: #0b7dda;
+    }
+    .button-list {
+      margin-top: 20px;
+    }
+    .button-item {
+      padding: 10px;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      background-color: #f9f9f9;
+    }
+    .button-item h4 {
+      margin: 0 0 5px 0;
+    }
+    .button-item p {
+      margin: 5px 0;
+      font-size: 12px;
+      color: #666;
+    }
+    .button-actions {
+      margin-top: 10px;
+    }
+    #add-button-form {
+      background-color: #f0f8ff;
+      padding: 15px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+    .hidden {
+      display: none;
+    }
+    .preview-button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 4px;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h3 data-i18n="button_management">跳转按钮管理</h3>
+  <div class="language-switcher">
+    <select id="language-selector">
+      <option value="zh_CN">中文</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+
+  <div id="add-button-form">
+    <div class="form-group">
+      <label for="button-name" data-i18n="button_name">按钮名称：</label>
+      <input type="text" id="button-name" data-i18n-placeholder="placeholder_button_name" placeholder="例如：ModelScope">
+    </div>
+
+    <div class="form-group">
+      <label for="button-template" data-i18n="target_url_template">目标网址模板：</label>
+      <input type="text" id="button-template" data-i18n-placeholder="placeholder_button_template" placeholder="例如：https://modelscope.cn/papers/{id}">
+    </div>
+
+    <div class="form-group">
+      <label for="button-logo" data-i18n="logo_url">Logo URL（可选）：</label>
+      <input type="text" id="button-logo" data-i18n-placeholder="placeholder_logo" placeholder="例如：https://example.com/logo.png">
+    </div>
+
+    <div class="form-group">
+      <label for="button-color" data-i18n="button_color">按钮颜色：</label>
+      <div class="color-picker">
+        <input type="color" id="button-color" value="#f7931e">
+        <input type="text" id="button-color-text" data-i18n-placeholder="placeholder_color" placeholder="例如：#66ccff 或 rgb(247, 147, 30)">
+      </div>
+    </div>
+
+    <input type="hidden" id="edit-index">
+    <button id="save-button" data-i18n="add_button">添加按钮</button>
+    <button id="cancel-edit" class="hidden" data-i18n="cancel">取消</button>
+
+    <div id="button-preview-container" class="hidden">
+      <p data-i18n="button_preview">按钮预览：</p>
+      <button id="button-preview" class="preview-button">预览按钮</button>
+    </div>
+  </div>
+
+  <div class="button-list">
+    <h4 data-i18n="configured_buttons">已配置的按钮：</h4>
+    <div id="buttons-container">
+      <!-- 按钮列表将在这里动态生成 -->
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

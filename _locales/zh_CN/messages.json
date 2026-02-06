@@ -1,0 +1,77 @@
+{
+  "extension_name": {
+    "message": "Papers 跳转助手"
+  },
+  "extension_description": {
+    "message": "从 arXiv 论文页面一键跳转到论文阅读助手站点。"
+  },
+  "button_management": {
+    "message": "跳转按钮管理"
+  },
+  "button_name": {
+    "message": "按钮名称："
+  },
+  "target_url_template": {
+    "message": "目标网址模板："
+  },
+  "logo_url": {
+    "message": "Logo URL（可选）："
+  },
+  "button_color": {
+    "message": "按钮颜色："
+  },
+  "button_preview": {
+    "message": "按钮预览："
+  },
+  "add_button": {
+    "message": "添加按钮"
+  },
+  "update_button": {
+    "message": "更新按钮"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "configured_buttons": {
+    "message": "已配置的按钮："
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "no_configured_buttons": {
+    "message": "暂无配置的按钮"
+  },
+  "preview_button": {
+    "message": "预览按钮"
+  },
+  "error_fill_required": {
+    "message": "请填写按钮名称和目标网址模板！"
+  },
+  "error_template_placeholder": {
+    "message": "模板必须包含 {id} 占位符！"
+  },
+  "error_invalid_logo": {
+    "message": "Logo URL 格式不正确！"
+  },
+  "error_invalid_color": {
+    "message": "颜色格式不正确，请使用十六进制格式（如 #ff0000）或RGB格式（如 rgb(255, 0, 0)）"
+  },
+  "confirm_delete": {
+    "message": "确定要删除这个按钮吗？"
+  },
+  "saved_successfully": {
+    "message": "保存成功！"
+  },
+  "deleted_successfully": {
+    "message": "删除成功！"
+  },
+  "save_failed": {
+    "message": "保存按钮失败，请重试。"
+  },
+  "delete_failed": {
+    "message": "删除按钮失败，请重试。"
+  }
+}

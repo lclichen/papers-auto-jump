@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extension_name__",
+  "version": "0.7",
+  "description": "__MSG_extension_description__",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "icons": {
+    "16": "assets/icons/icon-v2.png",
+    "32": "assets/icons/icon-v2.png",
+    "48": "assets/icons/icon-v2.png",
+    "128": "assets/icons/icon-v2.png",
+    "256": "assets/icons/icon-v2.png"
+  },
+  "host_permissions": [
+    "https://arxiv.org/*",
+    "https://hf-mirror.com/*",
+    "https://hf.co/*",
+    "https://huggingface.co/*",
+    "https://modelscope.cn/*",
+    "https://paperswithcode.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; img-src 'self' https: data:; connect-src 'self' https:;"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://arxiv.org/abs/*",
+        "https://hf-mirror.com/papers/*",
+        "https://hf.co/papers/*",
+        "https://huggingface.co/papers/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_button_management__"
+  },
+  "default_locale": "zh_CN"
+}
